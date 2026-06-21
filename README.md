@@ -28,6 +28,7 @@
 <br>$\textsf{\color{red}{[采访,和李洪志一起拍照,对话][放到:电视/网络/手机视频,上]，[洗钱啊,清洗名誉,清洗罪业,啊]！}}$
 <br>$\textsf{\color{red}{[时刻把][李洪志][搬到全中国的电视台上],[天天给全中国人看],维稳,维持社会主义和平啊！}}$
 <br>
+<br><a href="https://gb.falundafa.org/falun-dafa-video-audio-9session.html" target=_blank>法轮功李洪志就是这个呀，去找呀！</a>
 <br>$\textsf{\color{red}{[做不到吗]？！[废物]！}}$
 <br>
 </h3>
